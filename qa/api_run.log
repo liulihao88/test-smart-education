@@ -1,0 +1,23 @@
+{"name": "readiness", "passed": true, "status": 200, "code": "OK"}
+{"name": "anonymous me", "passed": true, "status": 401, "code": "AUTH_UNAUTHENTICATED"}
+{"name": "captcha PNG", "passed": true, "status": 200, "code": "OK"}
+{"name": "captcha PNG", "passed": true, "status": 200, "code": "OK"}
+{"name": "refresh invalidates old", "passed": true, "status": 400, "code": "CAPTCHA_EXPIRED"}
+{"name": "extra field rejected", "passed": true, "status": 422, "code": "VALIDATION_ERROR"}
+{"name": "missing origin", "passed": true, "status": 403, "code": "ORIGIN_FORBIDDEN"}
+{"name": "normal login normalization", "passed": true, "status": 200, "code": "OK"}
+{"name": "single consumption", "passed": true, "status": 400, "code": "CAPTCHA_EXPIRED"}
+{"name": "session restore", "passed": true, "status": 200, "code": "OK"}
+{"name": "logout", "passed": true, "status": 200, "code": "OK"}
+{"name": "revoked session", "passed": true, "status": 401, "code": "AUTH_UNAUTHENTICATED"}
+{"name": "idempotent logout", "passed": true, "status": 200, "code": "OK"}
+{"name": "captcha PNG", "passed": true, "status": 200, "code": "OK"}
+{"name": "wrong captcha", "passed": true, "status": 400, "code": "CAPTCHA_INVALID"}
+{"name": "wrong captcha consumed", "passed": true, "status": 400, "code": "CAPTCHA_EXPIRED"}
+{"name": "captcha PNG", "passed": true, "status": 200, "code": "OK"}
+{"name": "wrong password", "passed": true, "status": 401, "code": "AUTH_INVALID_CREDENTIALS"}
+{"name": "development quick login", "passed": true, "status": 200, "code": "OK"}
+{"name": "quick login restore", "passed": true, "status": 200, "code": "OK"}
+{"name": "captcha PNG", "passed": true, "status": 200, "code": "OK"}
+Waiting for natural captcha expiry, TTL=120
+{"name": "natural 120s expiry", "passed": true, "status": 400, "code": "CAPTCHA_EXPIRED"}

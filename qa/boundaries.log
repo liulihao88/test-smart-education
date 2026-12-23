@@ -1,0 +1,3 @@
+FAIL captcha forbidden characters: IM9C
+Concurrent API results: ['OK', 'CAPTCHA_EXPIRED', 'CAPTCHA_EXPIRED']
+Rate limit: 429 RATE_LIMITED Retry-After 15

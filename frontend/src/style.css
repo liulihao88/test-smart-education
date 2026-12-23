@@ -1,0 +1,285 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background:
+    radial-gradient(ellipse at top left, #dde6fc, transparent 28%),
+    linear-gradient(#f4f7fd, #e9f0fb);
+  color: #171e2b;
+  font:
+    14px/1.6 system-ui,
+    sans-serif;
+}
+#app {
+  min-height: 100dvh;
+  display: grid;
+  place-content: center;
+  padding: 40px;
+  grid-template-columns: minmax(0, 1080px);
+}
+main {
+  display: grid;
+  grid-template-columns: 52.5% 47.5%;
+  background: white;
+  box-shadow: 0 34px 70px -28px #1a335e66;
+  border-radius: 26px;
+  overflow: hidden;
+}
+header {
+  background:
+    radial-gradient(ellipse at 80% 14%, #ffffff26, transparent 35%),
+    linear-gradient(145deg, #122e69, #2452a9 57%, #547de1);
+  color: white;
+  padding: 48px 8% 46%;
+  position: relative;
+}
+header:after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  aspect-ratio: 1129/494;
+  background: url("./assets/book.png") center/cover;
+  mask-image: linear-gradient(transparent, #000 13%);
+}
+.logo,
+.tags,
+.tags span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logo {
+  font-size: 18px;
+  gap: 14px;
+}
+.logo svg {
+  width: 42px;
+  height: 42px;
+  padding: 13px;
+  border-radius: 12px;
+  background: #ffffff26;
+  border: 1px solid #ffffff66;
+}
+small {
+  display: block;
+  color: #a6bde3;
+  font: 12px system-ui;
+  margin-top: 34px;
+}
+.logo small {
+  font-size: 10px;
+  margin-top: 5px;
+}
+h2 {
+  font-size: 36px;
+  line-height: 1.4;
+  margin: 16px 0 16px 18%;
+}
+h2 span {
+  color: #b3d0ff;
+}
+.intro p {
+  color: #c4d8fb;
+  line-height: 1.9;
+  margin: 0 0 28px;
+}
+.tags span {
+  gap: 6px;
+  font-size: 13px;
+  color: #e0ecff;
+  background: #ffffff20;
+  border: 1px solid #ffffff40;
+  padding: 9px 13px;
+  border-radius: 24px;
+}
+svg {
+  width: 16px;
+  height: 16px;
+}
+section {
+  align-self: center;
+  padding: 60px 15%;
+  overflow-wrap: anywhere;
+}
+h1 {
+  font-size: 30px;
+  margin: 0;
+}
+section p,
+footer {
+  color: #687182;
+}
+form p {
+  margin: 12px 0 32px;
+}
+label {
+  display: block;
+  margin: 18px 0 8px;
+}
+label input {
+  margin-top: 8px;
+}
+button,
+input {
+  font: inherit;
+  border: 0;
+  background: white;
+  color: inherit;
+  border-radius: 8px;
+}
+button {
+  cursor: pointer;
+  font-weight: 600;
+}
+button:hover {
+  filter: brightness(0.94);
+}
+button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+input,
+.challenge button {
+  display: block;
+  width: 100%;
+  height: 44px;
+  min-width: 0;
+  border: 1px solid #d4def9;
+  padding: 0 11px;
+}
+input::placeholder {
+  color: #929daf;
+}
+input:focus {
+  outline: 1px solid #486ff7;
+  box-shadow: 0 6px 18px #4476ff12;
+}
+.challenge {
+  display: grid;
+  grid-template-columns: 1fr 31%;
+  gap: 8px;
+}
+.challenge button {
+  padding: 0;
+  overflow: hidden;
+  background: #eff5ff;
+}
+.challenge img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.primary,
+.quick {
+  background: #4774f3;
+  color: white;
+  width: 100%;
+  margin-top: 18px;
+  height: 48px;
+  border-radius: 20px;
+  font-size: 16px;
+}
+.quick {
+  background: #e9434a;
+  height: 34px;
+  font-size: 14px;
+  margin-top: 10px;
+}
+[role="alert"]:not(:empty) {
+  margin-top: 8px;
+  color: #be252e;
+}
+footer {
+  margin-top: 24px;
+  border-top: 1px dashed #dfe7f7;
+  text-align: center;
+  font-size: 12px;
+  padding-top: 18px;
+}
+aside {
+  position: fixed;
+  right: 3%;
+  bottom: 5%;
+  display: flex;
+  gap: 8px;
+}
+aside div,
+aside > button {
+  display: flex;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px #22345138;
+  background: white;
+}
+aside button {
+  width: 38px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+}
+aside > button {
+  position: fixed;
+  right: 0;
+  top: 38%;
+  color: #f45c8a;
+}
+aside div button:first-child {
+  color: #fa5300;
+}
+@media (max-width: 1050px) {
+  section {
+    padding: 45px 9%;
+  }
+  header {
+    padding-inline: 6%;
+  }
+  .tags span {
+    padding: 7px;
+  }
+  h2 {
+    font-size: 30px;
+  }
+}
+@media (max-width: 1500px), (max-height: 800px) {
+  aside {
+    position: static;
+    justify-self: end;
+    margin-top: 16px;
+  }
+  aside > button {
+    position: static;
+  }
+}
+@media (max-width: 767px) {
+  #app {
+    padding: 20px 14px;
+    grid-template-columns: minmax(0, 440px);
+  }
+  main {
+    display: block;
+    border-radius: 18px;
+  }
+  .intro,
+  header:after {
+    display: none;
+  }
+  header {
+    padding: 20px 7%;
+  }
+  section {
+    padding: 26px 7%;
+  }
+  h1 {
+    font-size: 25px;
+  }
+  form p {
+    margin: 6px 0 22px;
+  }
+  input {
+    font-size: 16px;
+  }
+  .quick {
+    height: auto;
+    min-height: 40px;
+  }
+}

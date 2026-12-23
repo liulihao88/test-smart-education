@@ -1,0 +1,3 @@
+PASS 24 live captcha samples: alphabet, length, PNG, 120s declaration and Redis TTL
+PASS refresh invalidation, login, single consumption, restore and logout
+PASS incorrect answer consumes challenge

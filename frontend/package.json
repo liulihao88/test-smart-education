@@ -1,0 +1,27 @@
+{
+  "name": "smart-education",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "docker compose -f ../compose.yaml -f ../compose.dev.yaml run --rm backend alembic upgrade head && docker compose -f ../compose.yaml -f ../compose.dev.yaml run --rm backend python -m app.cli.seed_demo && docker compose -f ../compose.yaml -f ../compose.dev.yaml up --build",
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "vue-tsc --noEmit",
+    "lint": "eslint src"
+  },
+  "dependencies": {
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0",
+    "element-plus": "^2.9.5",
+    "lucide-vue-next": "^0.468.0"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5",
+    "@vitejs/plugin-vue": "^5.2.3",
+    "typescript": "~5.8.3",
+    "vue-tsc": "^3.0.0",
+    "eslint": "^9.25.0",
+    "eslint-plugin-vue": "^10.0.0",
+    "typescript-eslint": "^8.30.0"
+  }
+}

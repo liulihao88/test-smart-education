@@ -1,0 +1,53 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 340B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 1.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 94B done
+#3 DONE 0.0s
+
+#4 [1/8] FROM docker.io/library/python:3.12-slim@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14
+#4 resolve docker.io/library/python:3.12-slim@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14 done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 1.96kB done
+#5 DONE 0.0s
+
+#6 [6/8] COPY migrations ./migrations
+#6 CACHED
+
+#7 [5/8] COPY app ./app
+#7 CACHED
+
+#8 [2/8] WORKDIR /app
+#8 CACHED
+
+#9 [7/8] COPY alembic.ini .
+#9 CACHED
+
+#10 [3/8] COPY requirements.lock .
+#10 CACHED
+
+#11 [4/8] RUN pip install --no-cache-dir -r requirements.lock
+#11 CACHED
+
+#12 [8/8] RUN useradd --create-home app
+#12 CACHED
+
+#13 exporting to image
+#13 exporting layers done
+#13 exporting manifest sha256:82b02acd666d694a17f26e855938d6f61664786dc96dccc5d2a3dc715896b998 done
+#13 exporting config sha256:06dbc050fc6198d57e7efcea56c664764c97a47daea8efd38f66298df95518f5 done
+#13 exporting attestation manifest sha256:dd11ad28ae6b2e453dd3c741d074d97d19980340d08c94eebd95f3f78ead28e9 done
+#13 exporting manifest list sha256:7e21ec30afdad61b8ce96dd52da97687198fd237be2db0ffcf7122bd21537285 done
+#13 naming to docker.io/library/smarteducation-qa-backend:latest done
+#13 unpacking to docker.io/library/smarteducation-qa-backend:latest done
+#13 DONE 0.0s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/3thsyvkdy3xwsmadk7ox20gpc

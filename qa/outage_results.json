@@ -1,0 +1,22 @@
+[
+  {
+    "path": "ready",
+    "status": 503,
+    "code": "SERVICE_UNAVAILABLE"
+  },
+  {
+    "path": "auth/captcha",
+    "status": 503,
+    "code": "SERVICE_UNAVAILABLE"
+  },
+  {
+    "path": "auth/logout",
+    "status": 503,
+    "code": "SERVICE_UNAVAILABLE"
+  },
+  {
+    "path": "health",
+    "status": 200,
+    "code": "OK"
+  }
+]

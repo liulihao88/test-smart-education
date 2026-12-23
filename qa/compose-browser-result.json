@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "checks": [
+    "nginx real login",
+    "reload session restore",
+    "logout redirect"
+  ],
+  "url": "http://localhost:8080/login"
+}

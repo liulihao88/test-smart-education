@@ -1,0 +1,237 @@
+{
+  "results": [
+    {
+      "name": "anonymous route redirects",
+      "passed": true
+    },
+    {
+      "name": "layout 1440",
+      "passed": true,
+      "detail": {
+        "width": 1440,
+        "scroll": 1440,
+        "form": {
+          "x": 823.9375,
+          "y": 199.125,
+          "w": 359.125,
+          "h": 545.75,
+          "right": 1183.0625,
+          "bottom": 744.875
+        },
+        "aside": {
+          "x": 1062,
+          "y": 820.875,
+          "w": 198,
+          "h": 40,
+          "right": 1260,
+          "bottom": 860.875
+        },
+        "main": {
+          "x": 180,
+          "y": 139.125,
+          "w": 1080,
+          "h": 665.75,
+          "right": 1260,
+          "bottom": 804.875
+        },
+        "inputs": [
+          {
+            "x": 823.9375,
+            "y": 343.90625,
+            "w": 359.125,
+            "h": 44,
+            "right": 1183.0625,
+            "bottom": 387.90625
+          },
+          {
+            "x": 823.9375,
+            "y": 436.296875,
+            "w": 359.125,
+            "h": 44,
+            "right": 1183.0625,
+            "bottom": 480.296875
+          },
+          {
+            "x": 823.9375,
+            "y": 528.6875,
+            "w": 239.796875,
+            "h": 44,
+            "right": 1063.734375,
+            "bottom": 572.6875
+          },
+          {
+            "x": 1071.734375,
+            "y": 528.6875,
+            "w": 111.328125,
+            "h": 44,
+            "right": 1183.0625,
+            "bottom": 572.6875
+          },
+          {
+            "x": 823.9375,
+            "y": 590.6875,
+            "w": 359.125,
+            "h": 48,
+            "right": 1183.0625,
+            "bottom": 638.6875
+          },
+          {
+            "x": 823.9375,
+            "y": 648.6875,
+            "w": 359.125,
+            "h": 34,
+            "right": 1183.0625,
+            "bottom": 682.6875
+          }
+        ]
+      }
+    },
+    {
+      "name": "layout 375",
+      "passed": true,
+      "detail": {
+        "width": 375,
+        "scroll": 375,
+        "form": {
+          "x": 38.28125,
+          "y": 251.015625,
+          "w": 298.4375,
+          "h": 527.75,
+          "right": 336.71875,
+          "bottom": 778.765625
+        },
+        "aside": {
+          "x": 163,
+          "y": 820.765625,
+          "w": 198,
+          "h": 40,
+          "right": 361,
+          "bottom": 860.765625
+        },
+        "main": {
+          "x": 14,
+          "y": 139.21875,
+          "w": 347,
+          "h": 665.546875,
+          "right": 361,
+          "bottom": 804.765625
+        },
+        "inputs": [
+          {
+            "x": 38.28125,
+            "y": 371.796875,
+            "w": 298.4375,
+            "h": 44,
+            "right": 336.71875,
+            "bottom": 415.796875
+          },
+          {
+            "x": 38.28125,
+            "y": 464.1875,
+            "w": 298.4375,
+            "h": 44,
+            "right": 336.71875,
+            "bottom": 508.1875
+          },
+          {
+            "x": 38.28125,
+            "y": 556.578125,
+            "w": 197.921875,
+            "h": 44,
+            "right": 236.203125,
+            "bottom": 600.578125
+          },
+          {
+            "x": 244.203125,
+            "y": 556.578125,
+            "w": 92.515625,
+            "h": 44,
+            "right": 336.71875,
+            "bottom": 600.578125
+          },
+          {
+            "x": 38.28125,
+            "y": 618.578125,
+            "w": 298.4375,
+            "h": 48,
+            "right": 336.71875,
+            "bottom": 666.578125
+          },
+          {
+            "x": 38.28125,
+            "y": 676.578125,
+            "w": 298.4375,
+            "h": 40,
+            "right": 336.71875,
+            "bottom": 716.578125
+          }
+        ]
+      }
+    },
+    {
+      "name": "floating control feedback",
+      "passed": true
+    },
+    {
+      "name": "empty account validation",
+      "passed": true
+    },
+    {
+      "name": "wrong password feedback",
+      "passed": true
+    },
+    {
+      "name": "normal login via keyboard",
+      "passed": true
+    },
+    {
+      "name": "reload restores session",
+      "passed": true
+    },
+    {
+      "name": "authenticated login redirects",
+      "passed": true
+    },
+    {
+      "name": "logout outage preserves result and reports failure",
+      "passed": true
+    },
+    {
+      "name": "session restore outage shows retry",
+      "passed": true
+    },
+    {
+      "name": "development quick login",
+      "passed": true
+    },
+    {
+      "name": "browser logout revokes session",
+      "passed": true
+    },
+    {
+      "name": "logout route guard",
+      "passed": true
+    },
+    {
+      "name": "captcha refresh changes image",
+      "passed": true
+    },
+    {
+      "name": "captcha outage feedback",
+      "passed": true
+    },
+    {
+      "name": "captcha outage recovery",
+      "passed": true
+    },
+    {
+      "name": "production bundle hides quick login",
+      "passed": true
+    },
+    {
+      "name": "no uncaught browser errors",
+      "passed": true
+    }
+  ],
+  "errors": []
+}

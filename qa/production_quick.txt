@@ -1,0 +1,9 @@
+HTTP/1.1 404 Not Found
+date: Wed, 23 Dec 2026 08:10:13 GMT
+server: uvicorn
+content-type: application/json
+content-length: 112
+x-request-id: ad55acd1-72f5-46f8-9895-4998d06217f6
+cache-control: no-store
+
+{"code":"NOT_FOUND","message":"接口不存在","data":null,"request_id":"ad55acd1-72f5-46f8-9895-4998d06217f6"}
