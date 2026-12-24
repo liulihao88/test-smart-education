@@ -3,11 +3,15 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "start": "docker compose -f ../compose.yaml -f ../compose.dev.yaml run --rm backend alembic upgrade head && docker compose -f ../compose.yaml -f ../compose.dev.yaml run --rm backend python -m app.cli.seed_demo && docker compose -f ../compose.yaml -f ../compose.dev.yaml up --build",
-    "dev": "vite",
+    "start": "set -a && . ../.env && export DATABASE_URL=postgresql+asyncpg://smart:smart@127.0.0.1:5432/smart_education REDIS_URL=redis://127.0.0.1:6379/0 PUBLIC_ORIGIN=http://localhost:5173 && set +a && docker compose -f ../compose.yaml -f ../compose.dev.yaml up -d db redis && cd ../backend && .venv/bin/alembic upgrade head && .venv/bin/python -m app.cli.seed_demo && .venv/bin/uvicorn app.main:app --reload --port 8000",
+    "dev": "vite --host 127.0.0.1",
     "build": "vite build",
     "typecheck": "vue-tsc --noEmit",
-    "lint": "eslint src"
+    "lint": "eslint src",
+    "prepare": "sybz-code-standard prepare",
+    "lint:check": "sybz-code-standard eslint .",
+    "lint:prettier": "sybz-code-standard prettier . --write",
+    "lint:prettier:check": "sybz-code-standard prettier . --check"
   },
   "dependencies": {
     "@sybz-components/utils": "^1.0.28",
