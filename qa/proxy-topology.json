@@ -1,0 +1,48 @@
+[
+  {
+    "name": "/test-smart-education-frontend-1",
+    "image": "sha256:444c347cb0bc63d245ee0c56aac864e35863af6f48be35c93df05384fa12b204",
+    "networks": {
+      "test-smart-education_proxy_backend": "172.30.0.10"
+    },
+    "ports": {
+      "80/tcp": []
+    },
+    "bindings": {
+      "80/tcp": [
+        {
+          "HostIp": "",
+          "HostPort": "8080"
+        }
+      ]
+    },
+    "command": [
+      "nginx",
+      "-g",
+      "daemon off;"
+    ],
+    "trusted_proxy": []
+  },
+  {
+    "name": "/test-smart-education-backend-1",
+    "image": "sha256:9aa04c8567379e20d04d5f4f58e7bb4f624a33e120af571d35e1eb53055e041b",
+    "networks": {
+      "test-smart-education_default": "172.26.0.4",
+      "test-smart-education_proxy_backend": "172.30.0.20"
+    },
+    "ports": {},
+    "bindings": {},
+    "command": [
+      "uvicorn",
+      "app.main:app",
+      "--host",
+      "0.0.0.0",
+      "--port",
+      "8000",
+      "--no-proxy-headers"
+    ],
+    "trusted_proxy": [
+      "TRUSTED_PROXY_IPS=172.30.0.10"
+    ]
+  }
+]

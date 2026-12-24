@@ -79,7 +79,12 @@ def set_cookie(response, name, value, max_age):
 def clear_session(response):
     response.delete_cookie('se_session',path='/',httponly=True,samesite='lax',secure=settings.app_env=='production')
 async def throttle(request, operation):
-    await rate.check(redis, operation, request.client.host if request.client else 'unknown')
+    # Only the Docker frontend nginx subnet is trusted to supply X-Real-IP.
+    # Uvicorn runs with --no-proxy-headers, so client-supplied forwarding headers
+    # are ignored unless the direct TCP peer is the explicitly configured proxy.
+    peer = request.client.host if request.client else 'unknown'
+    forwarded = request.headers.get('x-real-ip') if peer in settings.trusted_proxy_set else None
+    await rate.check(redis, operation, forwarded.strip() if forwarded else peer)
 async def establish(response, user, old):
     await auth.revoke(redis, old)
     token, expires = await auth.create_session(redis, str(user.id))

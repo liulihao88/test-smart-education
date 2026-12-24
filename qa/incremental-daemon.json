@@ -1,0 +1,123 @@
+{
+  "active_task_count": 1,
+  "active_tasks": [
+    {
+      "agent_name": "QA Engineer（测试智能体）",
+      "issue_id": "01a2a1d4-9702-75d1-8922-0933fb5e7856",
+      "issue_identifier": "LIUL-4",
+      "kind": "issue",
+      "phase": "running",
+      "provider": "codex",
+      "started_at": "2026-12-23T08:59:36Z",
+      "task_id": "01a2a220-ac55-7eab-9349-51fead4f59a9",
+      "title": "根据这个原型图, 来生成前后端一体的这个登录页",
+      "workspace_slug": "liulihao"
+    }
+  ],
+  "agents": [
+    "codex",
+    "openclaw",
+    "zcode"
+  ],
+  "cli_commit": "bfdc2dcd86e9fbc7831f6d7e42c570aa1a876f5b",
+  "cli_version": "0.17.1",
+  "codex_hooks_env_override": false,
+  "codex_inherit_user_hooks": false,
+  "daemon_id": "01a2545a-0545-78a2-b7fe-6bf7fb93c095",
+  "device_name": "lihaodeMacBook-Pro.local",
+  "failed_terminal_report_bytes": 0,
+  "failed_terminal_report_count": 0,
+  "launched_by": "desktop",
+  "os": "darwin",
+  "pending_terminal_report_bytes": 0,
+  "pending_terminal_report_count": 0,
+  "pid": 99490,
+  "profile": "desktop-api.multica.ai",
+  "recent_tasks": [
+    {
+      "agent_name": "Product Manager(产品分析智能体)",
+      "completed_at": "2026-12-23T08:59:48Z",
+      "duration_ms": 33751,
+      "issue_id": "01a2a1d4-9702-75d1-8922-0933fb5e7856",
+      "issue_identifier": "LIUL-4",
+      "kind": "issue",
+      "phase": "completed",
+      "provider": "codex",
+      "started_at": "2026-12-23T08:59:15Z",
+      "task_id": "01a2a220-5c15-7e4b-8fd9-def34d81d455",
+      "title": "根据这个原型图, 来生成前后端一体的这个登录页",
+      "workspace_slug": "liulihao"
+    },
+    {
+      "agent_name": "Frontend Engineer(前端开发智能体)",
+      "completed_at": "2026-12-23T08:59:31Z",
+      "duration_ms": 371231,
+      "issue_id": "01a2a1d4-9702-75d1-8922-0933fb5e7856",
+      "issue_identifier": "LIUL-4",
+      "kind": "issue",
+      "phase": "completed",
+      "provider": "codex",
+      "started_at": "2026-12-23T08:53:20Z",
+      "task_id": "01a2a21a-ee6d-7476-98d2-89a01391cae2",
+      "title": "根据这个原型图, 来生成前后端一体的这个登录页",
+      "workspace_slug": "liulihao"
+    },
+    {
+      "agent_name": "Backend Engineer(后端开发智能体)",
+      "completed_at": "2026-12-23T08:25:52Z",
+      "duration_ms": 876511,
+      "issue_id": "01a2a1f4-6bb5-7beb-ae8a-76caaf5eb5dd",
+      "issue_identifier": "LIUL-5",
+      "kind": "issue",
+      "phase": "completed",
+      "provider": "codex",
+      "started_at": "2026-12-23T08:11:16Z",
+      "task_id": "01a2a1f4-6bfe-74b7-bc18-fdc1b1f32ec2",
+      "title": "验证码生成包含 PRD 排除的易混淆字符",
+      "workspace_slug": "liulihao"
+    },
+    {
+      "agent_name": "QA Engineer（测试智能体）",
+      "completed_at": "2026-12-23T08:23:32Z",
+      "duration_ms": 532511,
+      "issue_id": "01a2a1d4-9702-75d1-8922-0933fb5e7856",
+      "issue_identifier": "LIUL-4",
+      "kind": "issue",
+      "phase": "completed",
+      "provider": "codex",
+      "started_at": "2026-12-23T08:14:40Z",
+      "task_id": "01a2a1f6-f0c1-7dca-9026-de2f7c768f59",
+      "title": "根据这个原型图, 来生成前后端一体的这个登录页",
+      "workspace_slug": "liulihao"
+    },
+    {
+      "agent_name": "Product Manager(产品分析智能体)",
+      "completed_at": "2026-12-23T08:22:50Z",
+      "duration_ms": 13918,
+      "issue_id": "01a2a1d4-9702-75d1-8922-0933fb5e7856",
+      "issue_identifier": "LIUL-4",
+      "kind": "issue",
+      "phase": "completed",
+      "provider": "codex",
+      "started_at": "2026-12-23T08:22:37Z",
+      "task_id": "01a2a1fe-d194-71ad-bc5b-5e05a3dbc9b5",
+      "title": "根据这个原型图, 来生成前后端一体的这个登录页",
+      "workspace_slug": "liulihao"
+    }
+  ],
+  "resource_wait_task_count": 0,
+  "running_task_count": 1,
+  "server_url": "https://api.multica.ai",
+  "status": "running",
+  "uptime": "24h57m4s",
+  "workspaces": [
+    {
+      "id": "f22fa087-d4e5-495c-9d66-2a21bcab6676",
+      "runtimes": [
+        "1830de47-ebfa-4ea7-85f4-14478762504d",
+        "f740cadf-124c-493b-996f-dc2d3f018dbd",
+        "74b682ed-8409-4d3d-a747-91d48ad94ac4"
+      ]
+    }
+  ]
+}

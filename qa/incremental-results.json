@@ -1,0 +1,89 @@
+{
+  "checks": [
+    "production entry loads with real captcha",
+    {
+      "layout": 1440,
+      "geometry": {
+        "scroll": 1440,
+        "width": 1440,
+        "controls": [
+          {
+            "x": 823.9375,
+            "right": 1183.0625
+          },
+          {
+            "x": 823.9375,
+            "right": 1183.0625
+          },
+          {
+            "x": 823.9375,
+            "right": 1063.734375
+          },
+          {
+            "x": 1071.734375,
+            "right": 1183.0625
+          },
+          {
+            "x": 823.9375,
+            "right": 1183.0625
+          }
+        ]
+      }
+    },
+    {
+      "layout": 375,
+      "geometry": {
+        "scroll": 375,
+        "width": 375,
+        "controls": [
+          {
+            "x": 38.28125,
+            "right": 336.71875
+          },
+          {
+            "x": 38.28125,
+            "right": 336.71875
+          },
+          {
+            "x": 38.28125,
+            "right": 236.203125
+          },
+          {
+            "x": 244.203125,
+            "right": 336.71875
+          },
+          {
+            "x": 38.28125,
+            "right": 336.71875
+          }
+        ]
+      }
+    },
+    "sybz toast visible",
+    "production quick login hidden",
+    "real login and reload restore",
+    "logout returns login"
+  ],
+  "console": [
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    }
+  ],
+  "pageerrors": [],
+  "httpErrors": [
+    {
+      "url": "http://localhost:5173/api/v1/auth/me",
+      "status": 401
+    },
+    {
+      "url": "http://localhost:5173/api/v1/auth/me",
+      "status": 401
+    }
+  ],
+  "passed": true
+}

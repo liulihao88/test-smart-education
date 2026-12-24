@@ -1,0 +1,138 @@
+ Image test-smart-education-backend Building 
+ Image test-smart-education-frontend Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.17kB done
+#1 DONE 0.0s
+
+#2 [backend internal] load build definition from Dockerfile
+#2 transferring dockerfile:
+#2 transferring dockerfile: 340B done
+#2 DONE 0.0s
+
+#3 [frontend internal] load build definition from Dockerfile
+#3 transferring dockerfile: 452B done
+#3 DONE 0.0s
+
+#4 [frontend internal] load metadata for docker.io/library/node:22-alpine
+#4 DONE 0.0s
+
+#5 [frontend internal] load metadata for docker.io/library/nginx:alpine
+#5 ...
+
+#6 [backend internal] load metadata for docker.io/library/python:3.12-slim
+#6 DONE 1.0s
+
+#5 [frontend internal] load metadata for docker.io/library/nginx:alpine
+#5 DONE 1.0s
+
+#7 [backend internal] load .dockerignore
+#7 transferring context: 94B done
+#7 DONE 0.0s
+
+#8 [frontend internal] load .dockerignore
+#8 transferring context: 64B done
+#8 DONE 0.0s
+
+#9 [backend 1/8] FROM docker.io/library/python:3.12-slim@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14
+#9 resolve docker.io/library/python:3.12-slim@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14 0.0s done
+#9 DONE 0.0s
+
+#10 [frontend build 1/6] FROM docker.io/library/node:22-alpine@sha256:c610fcdfb1d5b4740dd70c284ed3cb16bb857e0f7166196e36a5501df7a3aa32
+#10 resolve docker.io/library/node:22-alpine@sha256:c610fcdfb1d5b4740dd70c284ed3cb16bb857e0f7166196e36a5501df7a3aa32 0.0s done
+#10 DONE 0.0s
+
+#11 [frontend stage-1 1/3] FROM docker.io/library/nginx:alpine@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8
+#11 resolve docker.io/library/nginx:alpine@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8 0.0s done
+#11 DONE 0.0s
+
+#12 [backend internal] load build context
+#12 transferring context: 1.96kB done
+#12 DONE 0.0s
+
+#13 [frontend internal] load build context
+#13 transferring context: 911B done
+#13 DONE 0.0s
+
+#14 [backend 7/8] COPY alembic.ini .
+#14 CACHED
+
+#15 [backend 6/8] COPY migrations ./migrations
+#15 CACHED
+
+#16 [backend 5/8] COPY app ./app
+#16 CACHED
+
+#17 [backend 3/8] COPY requirements.lock .
+#17 CACHED
+
+#18 [backend 2/8] WORKDIR /app
+#18 CACHED
+
+#19 [backend 4/8] RUN pip install --no-cache-dir -r requirements.lock
+#19 CACHED
+
+#20 [backend 8/8] RUN useradd --create-home app
+#20 CACHED
+
+#21 [frontend build 6/6] RUN if [ "production" = development ]; then NODE_ENV=development npm run build -- --mode development; else npm run build; fi
+#21 CACHED
+
+#22 [frontend build 4/6] RUN npm ci
+#22 CACHED
+
+#23 [frontend build 5/6] COPY . .
+#23 CACHED
+
+#24 [frontend stage-1 2/3] COPY nginx.conf /etc/nginx/conf.d/default.conf
+#24 CACHED
+
+#25 [frontend build 3/6] COPY package*.json ./
+#25 CACHED
+
+#26 [frontend build 2/6] WORKDIR /web
+#26 CACHED
+
+#27 [frontend stage-1 3/3] COPY --from=build /web/dist /usr/share/nginx/html
+#27 CACHED
+
+#28 [frontend] exporting to image
+#28 exporting layers done
+#28 exporting manifest sha256:598af71e26017f0243cae0e4b2e4c6e7f8261396060f25bd2a64d9e0a0980b1a done
+#28 exporting config sha256:066cc8cef21504db7896134f5f84108218c5677625dda2deea8942e81b28fdef done
+#28 exporting attestation manifest sha256:e792015c0e86827ad45fa23b21448f366792ea6ef27ff26614ed29e033d1ffda 0.0s done
+#28 exporting manifest list sha256:444c347cb0bc63d245ee0c56aac864e35863af6f48be35c93df05384fa12b204 done
+#28 naming to docker.io/library/test-smart-education-frontend:latest done
+#28 unpacking to docker.io/library/test-smart-education-frontend:latest done
+#28 DONE 0.1s
+
+#29 [backend] exporting to image
+#29 exporting layers done
+#29 exporting manifest sha256:762f9d90ca396ba19f519c9fa7a58c1b1246bb031e1d6203000a41f7a808ce56 done
+#29 exporting config sha256:e2a5d8f59b7762e68ac3c7cd9ad3e1d11edd76625e534e2a1b8ead04f0d917f8 done
+#29 exporting attestation manifest sha256:0d6665dbfcb0394beed9f0ca4def9111147d3515646ca47c92108a9f13a68cf3 0.0s done
+#29 exporting manifest list sha256:9aa04c8567379e20d04d5f4f58e7bb4f624a33e120af571d35e1eb53055e041b done
+#29 naming to docker.io/library/test-smart-education-backend:latest done
+#29 unpacking to docker.io/library/test-smart-education-backend:latest done
+#29 DONE 0.1s
+
+#30 [frontend] resolving provenance for metadata file
+#30 DONE 0.0s
+
+#31 [backend] resolving provenance for metadata file
+#31 DONE 0.0s
+ Image test-smart-education-backend Built 
+ Image test-smart-education-frontend Built 
+ Container test-smart-education-db-1 Running 
+ Container test-smart-education-redis-1 Running 
+ Container test-smart-education-backend-1 Recreate 
+ Container test-smart-education-backend-1 Recreated 
+ Container test-smart-education-frontend-1 Recreate 
+ Container test-smart-education-frontend-1 Recreated 
+ Container test-smart-education-db-1 Waiting 
+ Container test-smart-education-redis-1 Waiting 
+ Container test-smart-education-db-1 Healthy 
+ Container test-smart-education-redis-1 Healthy 
+ Container test-smart-education-backend-1 Starting 
+ Container test-smart-education-backend-1 Started 
+ Container test-smart-education-frontend-1 Starting 
+ Container test-smart-education-frontend-1 Started 

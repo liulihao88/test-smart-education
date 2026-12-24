@@ -1,0 +1,500 @@
+[
+    {
+        "Id": "90be4292b61b6825607e62b243ebdb0cc7386e43862e18435d1d8671a361c9cb",
+        "Created": "2026-12-23T09:21:46.071029467Z",
+        "Path": "/docker-entrypoint.sh",
+        "Args": [
+            "nginx",
+            "-g",
+            "daemon off;"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 61487,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-23T09:21:46.875537342Z",
+            "FinishedAt": "0001-01-01T00:00:00Z"
+        },
+        "Image": "sha256:444c347cb0bc63d245ee0c56aac864e35863af6f48be35c93df05384fa12b204",
+        "ResolvConfPath": "/var/lib/docker/containers/90be4292b61b6825607e62b243ebdb0cc7386e43862e18435d1d8671a361c9cb/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/90be4292b61b6825607e62b243ebdb0cc7386e43862e18435d1d8671a361c9cb/hostname",
+        "HostsPath": "/var/lib/docker/containers/90be4292b61b6825607e62b243ebdb0cc7386e43862e18435d1d8671a361c9cb/hosts",
+        "LogPath": "/var/lib/docker/containers/90be4292b61b6825607e62b243ebdb0cc7386e43862e18435d1d8671a361c9cb/90be4292b61b6825607e62b243ebdb0cc7386e43862e18435d1d8671a361c9cb-json.log",
+        "Name": "/test-smart-education-frontend-1",
+        "RestartCount": 0,
+        "Driver": "overlayfs",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": null,
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "test-smart-education_proxy_backend",
+            "PortBindings": {
+                "80/tcp": [
+                    {
+                        "HostIp": "",
+                        "HostPort": "8080"
+                    }
+                ]
+            },
+            "RestartPolicy": {
+                "Name": "no",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/acpi",
+                "/proc/asound",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/sys/devices/virtual/powercap",
+                "/sys/firmware"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "Storage": {
+            "RootFS": {
+                "Snapshot": {
+                    "Name": "overlayfs"
+                }
+            }
+        },
+        "Mounts": [],
+        "Config": {
+            "Hostname": "90be4292b61b",
+            "Domainname": "",
+            "User": "",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "ExposedPorts": {
+                "80/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "NGINX_VERSION=1.31.11",
+                "PKG_RELEASE=1",
+                "DYNPKG_RELEASE=1",
+                "NJS_VERSION=1.0.2",
+                "NJS_RELEASE=1",
+                "ACME_VERSION=0.4.2"
+            ],
+            "Cmd": [
+                "nginx",
+                "-g",
+                "daemon off;"
+            ],
+            "Image": "test-smart-education-frontend",
+            "Volumes": null,
+            "WorkingDir": "/",
+            "Entrypoint": [
+                "/docker-entrypoint.sh"
+            ],
+            "Labels": {
+                "com.docker.compose.config-hash": "7e5743a153315d8f3d829bb05f52e96056af01ef09807b195fa70cf603117cf5",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "backend:service_started:false",
+                "com.docker.compose.image": "sha256:444c347cb0bc63d245ee0c56aac864e35863af6f48be35c93df05384fa12b204",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "test-smart-education",
+                "com.docker.compose.project.config_files": "/Users/liulihao/testProject/test-smart-education/compose.yaml,/Users/liulihao/testProject/test-smart-education/compose.dev.yaml",
+                "com.docker.compose.project.working_dir": "/Users/liulihao/testProject/test-smart-education",
+                "com.docker.compose.replace": "frontend-1",
+                "com.docker.compose.service": "frontend",
+                "com.docker.compose.version": "5.1.4",
+                "maintainer": "NGINX Docker Maintainers \u003cdocker-maint@nginx.com\u003e"
+            },
+            "StopSignal": "SIGQUIT",
+            "StopTimeout": 1
+        },
+        "NetworkSettings": {
+            "SandboxID": "403f633c82a43782b383952101f9eccb9c888b60e178eef3a1310f8a0c57989f",
+            "SandboxKey": "/var/run/docker/netns/403f633c82a4",
+            "Ports": {
+                "80/tcp": []
+            },
+            "Networks": {
+                "test-smart-education_proxy_backend": {
+                    "IPAMConfig": {
+                        "IPv4Address": "172.30.0.10"
+                    },
+                    "Links": null,
+                    "Aliases": [
+                        "test-smart-education-frontend-1",
+                        "frontend"
+                    ],
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "b34b42bf41089f9462f98155cc70ce9bca58f932f6b13b7a27f1c4792c1b41a6",
+                    "EndpointID": "dfc753efe8a5824c36538823ff1253635014c1b20a14386495db764d1b6c3eb2",
+                    "Gateway": "",
+                    "IPAddress": "172.30.0.10",
+                    "MacAddress": "a6:5e:0b:6d:db:52",
+                    "IPPrefixLen": 24,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "test-smart-education-frontend-1",
+                        "frontend",
+                        "90be4292b61b"
+                    ]
+                }
+            }
+        },
+        "ImageManifestDescriptor": {
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "digest": "sha256:598af71e26017f0243cae0e4b2e4c6e7f8261396060f25bd2a64d9e0a0980b1a",
+            "size": 2189,
+            "platform": {
+                "architecture": "arm64",
+                "os": "linux"
+            }
+        }
+    },
+    {
+        "Id": "cc59826a62d034bb948cc92be66cb517515e74561f48c20c121f5e2af9e33b44",
+        "Created": "2026-12-23T09:21:45.654585508Z",
+        "Path": "uvicorn",
+        "Args": [
+            "app.main:app",
+            "--host",
+            "0.0.0.0",
+            "--port",
+            "8000",
+            "--no-proxy-headers"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 61431,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-23T09:21:46.787119342Z",
+            "FinishedAt": "0001-01-01T00:00:00Z"
+        },
+        "Image": "sha256:9aa04c8567379e20d04d5f4f58e7bb4f624a33e120af571d35e1eb53055e041b",
+        "ResolvConfPath": "/var/lib/docker/containers/cc59826a62d034bb948cc92be66cb517515e74561f48c20c121f5e2af9e33b44/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/cc59826a62d034bb948cc92be66cb517515e74561f48c20c121f5e2af9e33b44/hostname",
+        "HostsPath": "/var/lib/docker/containers/cc59826a62d034bb948cc92be66cb517515e74561f48c20c121f5e2af9e33b44/hosts",
+        "LogPath": "/var/lib/docker/containers/cc59826a62d034bb948cc92be66cb517515e74561f48c20c121f5e2af9e33b44/cc59826a62d034bb948cc92be66cb517515e74561f48c20c121f5e2af9e33b44-json.log",
+        "Name": "/test-smart-education-backend-1",
+        "RestartCount": 0,
+        "Driver": "overlayfs",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": null,
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "test-smart-education_default",
+            "PortBindings": {},
+            "RestartPolicy": {
+                "Name": "no",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/acpi",
+                "/proc/asound",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/sys/devices/virtual/powercap",
+                "/sys/firmware"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "Storage": {
+            "RootFS": {
+                "Snapshot": {
+                    "Name": "overlayfs"
+                }
+            }
+        },
+        "Mounts": [],
+        "Config": {
+            "Hostname": "cc59826a62d0",
+            "Domainname": "",
+            "User": "app",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "APP_ENV=development",
+                "REDIS_URL=redis://redis:6379/0",
+                "DATABASE_URL=postgresql+asyncpg://smart:smart@db:5432/smart_education",
+                "DEMO_USERNAME=teacher_demo",
+                "TRUSTED_PROXY_IPS=172.30.0.10",
+                "DEMO_PASSWORD=change-this-demo-password",
+                "PUBLIC_ORIGIN=http://localhost:8080",
+                "ENABLE_QUICK_LOGIN=true",
+                "SEED_DEMO_USER=true",
+                "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "LANG=C.UTF-8",
+                "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+                "PYTHON_VERSION=3.12.16",
+                "PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c"
+            ],
+            "Cmd": [
+                "uvicorn",
+                "app.main:app",
+                "--host",
+                "0.0.0.0",
+                "--port",
+                "8000",
+                "--no-proxy-headers"
+            ],
+            "Image": "test-smart-education-backend",
+            "Volumes": null,
+            "WorkingDir": "/app",
+            "Entrypoint": null,
+            "Labels": {
+                "com.docker.compose.config-hash": "a189e1b4ba57fcfc82cb8b6413179cfba91cbeb95c66ecfc7ce86f00bed2350f",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "db:service_healthy:false,redis:service_healthy:false",
+                "com.docker.compose.image": "sha256:9aa04c8567379e20d04d5f4f58e7bb4f624a33e120af571d35e1eb53055e041b",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "test-smart-education",
+                "com.docker.compose.project.config_files": "/Users/liulihao/testProject/test-smart-education/compose.yaml,/Users/liulihao/testProject/test-smart-education/compose.dev.yaml",
+                "com.docker.compose.project.working_dir": "/Users/liulihao/testProject/test-smart-education",
+                "com.docker.compose.replace": "backend-1",
+                "com.docker.compose.service": "backend",
+                "com.docker.compose.version": "5.1.4"
+            },
+            "StopTimeout": 1
+        },
+        "NetworkSettings": {
+            "SandboxID": "4cddd584d542517d9fd376aefb1de73ea70ebdb150a593940727e5a81f80a764",
+            "SandboxKey": "/var/run/docker/netns/4cddd584d542",
+            "Ports": {},
+            "Networks": {
+                "test-smart-education_default": {
+                    "IPAMConfig": {},
+                    "Links": null,
+                    "Aliases": [
+                        "test-smart-education-backend-1",
+                        "backend"
+                    ],
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "5baf994d920cc2e6769cbe47b65977950b63294dc5dd97d79a66e7ec081d6ed8",
+                    "EndpointID": "28e6fc47432a1129fb4a4827097e3701e467d520eb32b13ca08a47ff70f2b9d3",
+                    "Gateway": "172.26.0.1",
+                    "IPAddress": "172.26.0.4",
+                    "MacAddress": "5a:68:48:1d:29:dc",
+                    "IPPrefixLen": 16,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "test-smart-education-backend-1",
+                        "backend",
+                        "cc59826a62d0"
+                    ]
+                },
+                "test-smart-education_proxy_backend": {
+                    "IPAMConfig": {
+                        "IPv4Address": "172.30.0.20"
+                    },
+                    "Links": null,
+                    "Aliases": [
+                        "test-smart-education-backend-1",
+                        "backend"
+                    ],
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "b34b42bf41089f9462f98155cc70ce9bca58f932f6b13b7a27f1c4792c1b41a6",
+                    "EndpointID": "50604a2497ae627279fe463dba06666fe748520c8c58ecf763bb3dba129af449",
+                    "Gateway": "",
+                    "IPAddress": "172.30.0.20",
+                    "MacAddress": "0e:ec:89:b0:35:08",
+                    "IPPrefixLen": 24,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "test-smart-education-backend-1",
+                        "backend",
+                        "cc59826a62d0"
+                    ]
+                }
+            }
+        },
+        "ImageManifestDescriptor": {
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "digest": "sha256:762f9d90ca396ba19f519c9fa7a58c1b1246bb031e1d6203000a41f7a808ce56",
+            "size": 2379,
+            "platform": {
+                "architecture": "arm64",
+                "os": "linux"
+            }
+        }
+    }
+]

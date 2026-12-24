@@ -179,3 +179,27 @@ async def test_captcha_generation_alphabet(ctx, monkeypatch):
         assert image.startswith('data:image/png;base64,')
         assert 119 <= await redis.ttl('captcha:alphabet-test') <= 120
     assert ''.join(selected) == expected
+
+@pytest.mark.asyncio
+async def test_trusted_proxy_boundary_and_spoofing(ctx,monkeypatch):
+    from app.services import rate
+    client,redis,db=ctx
+    monkeypatch.setattr(main.settings,'trusted_proxy_ips','172.30.0.10')
+    seen=[]
+    async def record(redis_arg,operation,ip): seen.append(ip)
+    monkeypatch.setattr(rate,'check',record)
+    # Direct/untrusted peer cannot select a different bucket with spoofed headers.
+    await client.get('/api/v1/auth/captcha',headers={'X-Real-IP':'198.51.100.8','X-Forwarded-For':'198.51.100.8, 10.0.0.1'})
+    assert seen[-1]=='127.0.0.1'
+    # Even if an untrusted peer provides the proxy header, the real peer wins.
+    scope={'type':'http','http_version':'1.1','method':'GET','scheme':'http','path':'/api/v1/auth/captcha','raw_path':b'/api/v1/auth/captcha','query_string':b'','headers':[(b'x-real-ip',b'198.51.100.77')], 'client':('172.30.0.99',1234),'server':('test',80)}
+    transport=ASGITransport(app=main.app,client=('172.30.0.99',1234))
+    async with AsyncClient(transport=transport,base_url='http://test') as untrusted:
+        await untrusted.get('/api/v1/auth/captcha',headers={'X-Real-IP':'198.51.100.77'})
+    assert seen[-1]=='172.30.0.99'
+    # Only configured nginx peer is allowed to set the bucket identity.
+    trusted_transport=ASGITransport(app=main.app,client=('172.30.0.10',1234))
+    async with AsyncClient(transport=trusted_transport,base_url='http://test') as trusted:
+        await trusted.get('/api/v1/auth/captcha',headers={'X-Real-IP':'198.51.100.23','X-Forwarded-For':'203.0.113.55, 198.51.100.23'})
+    assert seen[-1]=='198.51.100.23'
+    assert seen[-1] not in {'203.0.113.55','172.30.0.10'}

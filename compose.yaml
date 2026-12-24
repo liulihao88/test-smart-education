@@ -10,9 +10,28 @@ services:
   backend:
     build: ./backend
     env_file: .env
+    environment:
+      TRUSTED_PROXY_IPS: ${TRUSTED_PROXY_IPS:-172.30.0.10}
     depends_on: {db: {condition: service_healthy}, redis: {condition: service_healthy}}
+    networks:
+      default: {}
+      proxy_backend:
+        ipv4_address: 172.30.0.20
   frontend:
     build: {context: ./frontend, args: {VITE_ENABLE_QUICK_LOGIN: "true"}}
     ports: ["8080:80"]
     depends_on: [backend]
+    networks:
+      # Keep the host-facing Nginx container on the default bridge so Docker
+      # publishes 8080:80 reliably; backend traffic remains on the isolated
+      # fixed-address proxy network below.
+      default: {}
+      proxy_backend:
+        ipv4_address: 172.30.0.10
 volumes: {db_data: {}}
+networks:
+  proxy_backend:
+    internal: true
+    ipam:
+      config:
+        - subnet: 172.30.0.0/24

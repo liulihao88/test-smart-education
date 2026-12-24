@@ -1,0 +1,1 @@
+{"passed": true, "results": [{"path": "/auth/captcha", "status": 200, "code": "OK"}, {"path": "/auth/login", "status": 200, "code": "OK"}, {"path": "/auth/me", "status": 200, "code": "OK"}, {"path": "/auth/logout", "status": 200, "code": "OK"}]}

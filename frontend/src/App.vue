@@ -1,11 +1,11 @@
 <script setup lang="ts">
 import { Languages, Shirt, WholeWord } from "lucide-vue-next";
-import { ElMessage } from "element-plus";
+import { $toast } from "@sybz-components/utils";
 import "element-plus/es/components/message/style/css";
 import BrandPanel from "./components/BrandPanel.vue";
 import { checking, failure } from "./auth/session";
 const retry = () => location.reload();
-const notify = () => ElMessage.info({ message: "暂未配置", grouping: true });
+const notify = () => $toast("暂未配置", "i");
 </script>
 <template>
   <main>
@@ -20,11 +20,11 @@ const notify = () => ElMessage.info({ message: "暂未配置", grouping: true })
   </main>
   <aside>
     <button title="翻译" @click="notify"><Languages /></button>
-    <div>
+    <s-flex>
       <button title="输入设置" @click="notify"><WholeWord /></button
       ><button title="语言" @click="notify">英</button
       ><button title="标点" @click="notify">；</button
       ><button title="主题" @click="notify"><Shirt /></button>
-    </div>
+    </s-flex>
   </aside>
 </template>

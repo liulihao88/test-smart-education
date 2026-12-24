@@ -1,0 +1,64 @@
+[
+    {
+        "Name": "test-smart-education_proxy_backend",
+        "Id": "b34b42bf41089f9462f98155cc70ce9bca58f932f6b13b7a27f1c4792c1b41a6",
+        "Created": "2026-12-23T09:14:54.894623596Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": null,
+            "Config": [
+                {
+                    "Subnet": "172.30.0.0/24",
+                    "Gateway": "172.30.0.1"
+                }
+            ]
+        },
+        "Internal": true,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Options": {
+            "com.docker.network.enable_ipv4": "true",
+            "com.docker.network.enable_ipv6": "false"
+        },
+        "Labels": {
+            "com.docker.compose.config-hash": "ff4e0a402a4189f9e2e37081bef51a2875416254b1ce46802a5f7733164e017b",
+            "com.docker.compose.network": "proxy_backend",
+            "com.docker.compose.project": "test-smart-education",
+            "com.docker.compose.version": "5.1.4"
+        },
+        "Containers": {
+            "90be4292b61b6825607e62b243ebdb0cc7386e43862e18435d1d8671a361c9cb": {
+                "Name": "test-smart-education-frontend-1",
+                "EndpointID": "dfc753efe8a5824c36538823ff1253635014c1b20a14386495db764d1b6c3eb2",
+                "MacAddress": "a6:5e:0b:6d:db:52",
+                "IPv4Address": "172.30.0.10/24",
+                "IPv6Address": ""
+            },
+            "cc59826a62d034bb948cc92be66cb517515e74561f48c20c121f5e2af9e33b44": {
+                "Name": "test-smart-education-backend-1",
+                "EndpointID": "50604a2497ae627279fe463dba06666fe748520c8c58ecf763bb3dba129af449",
+                "MacAddress": "0e:ec:89:b0:35:08",
+                "IPv4Address": "172.30.0.20/24",
+                "IPv6Address": ""
+            }
+        },
+        "Status": {
+            "IPAM": {
+                "Subnets": {
+                    "172.30.0.0/24": {
+                        "IPsInUse": 5,
+                        "DynamicIPsAvailable": 251
+                    }
+                }
+            }
+        }
+    }
+]
